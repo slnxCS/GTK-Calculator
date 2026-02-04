@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "wvqBmr2S8pk=",
+  "success": true,
+  "projectFilePath": "/home/slnx/C#/Calculator/Calculator/Calculator.csproj",
+  "expectedPackageFiles": [
+    "/home/slnx/.nuget/packages/gircore.cairo-1.0/0.7.0/gircore.cairo-1.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.freetype2-2.0/0.7.0/gircore.freetype2-2.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gdk-4.0/0.7.0/gircore.gdk-4.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gdkpixbuf-2.0/0.7.0/gircore.gdkpixbuf-2.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gio-2.0/0.7.0/gircore.gio-2.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.glib-2.0/0.7.0/gircore.glib-2.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gobject-2.0/0.7.0/gircore.gobject-2.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.graphene-1.0/0.7.0/gircore.graphene-1.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gsk-4.0/0.7.0/gircore.gsk-4.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.gtk-4.0/0.7.0/gircore.gtk-4.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.harfbuzz-0.0/0.7.0/gircore.harfbuzz-0.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.pango-1.0/0.7.0/gircore.pango-1.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/gircore.pangocairo-1.0/0.7.0/gircore.pangocairo-1.0.0.7.0.nupkg.sha512",
+    "/home/slnx/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
